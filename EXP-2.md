@@ -28,10 +28,22 @@ Where:
 	7)Stop the program
 
 # MATLAB CODE :
+<img width="720" height="1280" alt="86ee4573-c4cb-4450-b796-5cbbd3604751" src="https://github.com/user-attachments/assets/a63ed034-5b8e-4b03-860d-3c3f07a10af9" />
+<img width="720" height="1280" alt="91db4807-ef3d-4a94-b34e-f39c1a5eed95" src="https://github.com/user-attachments/assets/a02c70e8-8769-4d65-8e81-d884d2e0b410" />
+
+
+
 
 # OUTPUT GRAPH :
+<img width="720" height="1280" alt="91db4807-ef3d-4a94-b34e-f39c1a5eed95" src="https://github.com/user-attachments/assets/9fa1aa51-8f93-4be3-b9fe-6ab05f3aec66" />
+<img width="720" height="1280" alt="2417d4f4-9832-4534-87e8-cee9ffdcddbf" src="https://github.com/user-attachments/assets/3c5cc2ac-f444-4ec1-b372-4b5210890a98" />
+
+
 
 # Result :
+<img width="720" height="1280" alt="21f8ea4d-d6d0-446c-a0d5-e8a338883bcd" src="https://github.com/user-attachments/assets/9bdacfcd-5fea-4c5a-8a25-62a83a829145" />
+
+
 Thus, the Discrete Fourier Transform of the given discrete-time signal was successfully computed and plotted using MATLAB.
 
 
